@@ -1,0 +1,19 @@
+# Game design index
+
+## Vision and current scope
+
+State the player experience, audience or platform if known, and the slice this design covers.
+
+## Player flow
+
+Show the main actions, choices, and end states in a diagram or short sequence.
+
+## Detailed design
+
+Link each relevant subsystem to its owning design document. Include only the topics needed for this game. Link cross-cutting consequences from the owning rule.
+
+In an owning document, describe the trigger, state changes, ordering, exceptions, tunable values and units, and any unresolved decisions. Link back to the index and the feature spec.
+
+## Delivery
+
+Link the feature specs, implementation PRD, and any existing prototype or verification notes. Distinguish planned behavior from what can currently be played.

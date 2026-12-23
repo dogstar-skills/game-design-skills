@@ -1,0 +1,21 @@
+---
+name: game-ideation
+description: Use when exploring a new game concept, looking for a setting or mechanic that delivers a desired feeling, comparing game or real-world references, or turning a rough idea into a one-page concept and a first playtest.
+---
+
+# Game Ideation
+
+Help the user make a playable idea concrete enough to design or test. Work in the user's language. Carry forward choices they have already made.
+
+## Find the first decision
+
+1. Identify the feeling the player should have and the action that could produce it. When only a mood or theme exists, propose a small set of settings with meaningfully different actions, risks, and ways to leave or finish. If the setting is settled, move to the uncertain action.
+2. Compare options through a short scene the player could actually experience. Ask the question that changes the scene most. If the user requests questions one at a time, ask one and build on the reply. When they are unsure, give distinct options or a reversible suggestion, marked as provisional.
+3. When the user requests research, use available sources. For each relevant reference, record the observed mechanic or developer account, why it fits the question, and a testable hypothesis. Mark inferences. Avoid using references as specifications for copying a game.
+4. Describe the first 30 seconds, the repeated action, the key choice with consequences on both sides, and the session's goal and failure condition. Select the smallest experiment that can show whether the choice works. Name an observable behavior and a comparison when the comparison would distinguish two approaches.
+
+## Deliver the concept
+
+Use [the one-page template](assets/concept.md). A useful handoff explains what the player does, why the decision is hard, how the session ends, and what an experiment could teach. Record settled decisions, provisional assumptions, and open questions. If the critical choice remains vague, narrow that question and deliver a provisional concept if the user wants one.
+
+A concept can go to design documentation or directly to a small experiment. For an explicitly requested playable prototype, hand off its inputs, rules, boundaries, and observation criteria to implementation. For a request about an existing design document or live mechanic, follow the requested design or implementation task.
