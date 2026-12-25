@@ -26,6 +26,10 @@ The user's requested outcome determines where work starts. “Document which dro
 
 ## Use in a project
 
+```sh
+npx skills add dogstar-skills/game-design-skills
+```
+
 1. On GitHub, open **Code → Download ZIP** and extract the archive.
 2. From `skills/`, copy the whole folder for each skill you want into the appropriate folder in the **game project**. Keep its supporting files beside `SKILL.md`.
 
@@ -43,24 +47,3 @@ For platform details, see the [Claude Code skill guide](https://code.claude.com/
 [Residual Defense](examples/residual-defense.md) shows how one drone loadout rule moves from a player choice to a documented rule and a playable check.
 
 Each skill folder includes its own templates or references. A game project can use the skill alongside its existing document locations, rules, and test tools.
-
-## Install with PowerShell
-
-Run from the game project root with Git installed. For Claude Code set `$dest` to `.claude/skills`. The script checks for existing skill folders before copying. The clone remains in the temporary directory at `$src`.
-
-```powershell
-$src = Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString())
-git clone --quiet https://github.com/dogstar-skills/game-design-skills.git $src
-if ($LASTEXITCODE) { throw 'Clone failed' }
-$dest = '.agents/skills'
-$names = 'game-ideation','game-design-docs','game-feature-workflow'
-foreach ($name in $names) {
-    if (Test-Path -LiteralPath "$dest/$name") { throw "Already installed: $name" }
-}
-New-Item -ItemType Directory -Force -Path $dest | Out-Null
-foreach ($name in $names) {
-    Copy-Item -LiteralPath "$src/skills/$name" -Destination $dest -Recurse -ErrorAction Stop
-}
-```
-
-Use the [behavior checks](evals/scenarios.md) to test explanations, edits, implementation and verification separately.
