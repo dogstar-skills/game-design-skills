@@ -42,6 +42,19 @@ npx skills add dogstar-skills/game-design-skills
 
 For platform details, see the [Claude Code skill guide](https://code.claude.com/docs/en/skills) and the [Codex skill guide](https://developers.openai.com/codex/skills).
 
+### Project instructions
+
+Add these rules to `AGENTS.md` for Codex or `CLAUDE.md` for Claude Code.
+
+```md
+For game development requests, read the relevant skills and name them before starting.
+- Use game-ideation for concepts, core loops and playtest design.
+- Use game-design-docs for rules, balance design, feature specs and PRDs.
+- Use game-feature-workflow for prototypes, implementation, bug fixes and verification.
+For combined design and implementation requests, apply game-design-docs before game-feature-workflow.
+If asked only to explain or verify, leave files unchanged.
+```
+
 ## Worked example
 
 [Residual Defense](examples/residual-defense.md) shows how one drone loadout rule moves from a player choice to a documented rule and a playable check.
