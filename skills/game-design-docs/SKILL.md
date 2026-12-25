@@ -20,6 +20,8 @@ Trace one input through the affected rules in order. Look for explicit precedenc
 
 For tuning, distinguish the trial range, the selected value and the enforced bound. Check the boundary and both sides. If a limit defeats the requested effect, explain why before changing it.
 
+For changes that affect pacing, trace one consequence across systems through the next decision. Compare rewards per encounter and per minute, progression, difficulty and time to finish where relevant. Flag assumptions and where a playtest could disprove the chain.
+
 ## Build the views
 
 | Deliverable | Include |

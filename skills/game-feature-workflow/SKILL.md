@@ -23,4 +23,6 @@ Use the feature's acceptance criteria to cover its ordinary path, relevant bound
 
 Prefer existing validation and the same entry point the player uses. For a requested comparison, hold the scenario constant and state what changed. For performance measurements, record the runtime, workload, duration, tested state, metric, and observed values. A logic test or static inspection cannot establish browser playability or measured frame time.
 
+When a playtest misses its goal, rule out implementation errors first. Identify the smallest comparison that distinguishes tuning from changing a rule, cutting a feature or revisiting the core idea. Separate time spent retrying from progress. Leave unapproved cuts as recommendations.
+
 Report the resulting player-visible behavior, changed documents, and what was actually verified. Distinguish source inspection, logic tests, browser interaction, and performance measurements. Identify checks that could not run and why.
