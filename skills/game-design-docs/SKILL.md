@@ -16,7 +16,7 @@ Produce linked design documents that people can navigate and that an implementer
 
 ## Resolve overlapping rules
 
-Trace one input through the affected rules in order. Look for explicit precedence. If two rules conflict and precedence is missing, show the competing outcomes and the smallest decision needed. Leave that branch open, continue unaffected work, and avoid encoding a guessed winner in a test. A new observation can motivate a revision without silently replacing an approved rule.
+Trace one input through the affected rules in order. Look for explicit precedence. Preserve settled decisions. If an unresolved choice affects gameplay, scope or acceptance criteria, show the trade-off and ask the user before committing it to a rule or test. Continue unaffected work. Resolve delegated decisions with a brief rationale and handle minor, reversible details without asking. A new observation can motivate a revision without silently replacing an approved rule.
 
 For tuning, distinguish the trial range, the selected value and the enforced bound. Check the boundary and both sides. If a limit defeats the requested effect, explain why before changing it.
 

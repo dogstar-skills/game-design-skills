@@ -10,7 +10,7 @@ Help the user make a playable idea concrete enough to design or test. Work in th
 ## Find the first decision
 
 1. Identify the feeling the player should have and the action that could produce it. When only a mood or theme exists, propose a small set of settings with meaningfully different actions, risks, and ways to leave or finish. If the setting is settled, move to the uncertain action.
-2. Compare options through a short scene the player could actually experience. Ask the question that changes the scene most. If the user requests questions one at a time, ask one and build on the reply. When they are unsure, give distinct options or a reversible suggestion, marked as provisional.
+2. Compare options through a short scene the player could actually experience. Before committing to an unresolved choice that shapes the core experience or scope, ask the user the smallest question that settles it. Offer distinct options if useful. Respect requests for one question at a time. Decide delegated choices with a brief rationale. Use reversible defaults for minor details without asking and label assumptions as provisional.
 3. When the user requests research, use available sources. For each relevant reference, record the observed mechanic or developer account, why it fits the question, and a testable hypothesis. Mark inferences. Avoid using references as specifications for copying a game.
 4. Describe the first 30 seconds, the repeated action, the key choice with consequences on both sides, and the session's goal and failure condition. Select the smallest experiment that can show whether the choice works. Name an observable behavior and a comparison when the comparison would distinguish two approaches.
 
