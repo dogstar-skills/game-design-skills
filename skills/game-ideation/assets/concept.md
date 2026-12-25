@@ -10,11 +10,11 @@ Describe what the player sees, what they do, and what happens next. Show where t
 
 ## Play loop and choices
 
-List or diagram the loop. Explain the gain and risk on each side of the key choice. Describe the session goal and failure condition.
+List or diagram the loop. Explain the gain and risk on each side of the key choice. Describe the session goal and failure condition. What can the player tell before choosing? Could they ignore the trade-off and still succeed?
 
 ## Smallest useful experiment
 
-Specify the scene, inputs, essential rules, and observation. If comparing variants, say what stays fixed and what changes.
+Specify the scene, inputs, essential rules, and observation. If comparing variants, say what stays fixed and what changes. Give a warning sign that would make you reconsider the choice and a competing explanation for that sign.
 
 ## Decisions and open questions
 

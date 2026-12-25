@@ -31,3 +31,24 @@ flowchart LR
 ## 예시
 
 [잔류 방어선](examples/residual-defense.md)에서 드론 장착 규칙 하나가 구상, 기획, 구현 검증으로 이어지는 과정을 볼 수 있다.
+
+## PowerShell에서 설치하기
+
+Git이 설치된 환경에서 게임 프로젝트 루트에 아래 명령을 실행한다. 기본 대상은 Codex다. Claude Code는 `$dest`를 `.claude/skills`로 바꾼다. 같은 이름의 폴더가 있으면 복사 전에 멈춘다. 원본은 임시 폴더 `$src`에 남는다.
+
+```powershell
+$src = Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString())
+git clone --quiet https://github.com/dogstar-skills/game-design-skills.git $src
+if ($LASTEXITCODE) { throw 'Clone failed' }
+$dest = '.agents/skills'
+$names = 'game-ideation','game-design-docs','game-feature-workflow'
+foreach ($name in $names) {
+    if (Test-Path -LiteralPath "$dest/$name") { throw "Already installed: $name" }
+}
+New-Item -ItemType Directory -Force -Path $dest | Out-Null
+foreach ($name in $names) {
+    Copy-Item -LiteralPath "$src/skills/$name" -Destination $dest -Recurse -ErrorAction Stop
+}
+```
+
+[요청별 검증 사례](evals/scenarios.md)에서 설명, 문서 수정, 구현, 검증을 각각 시험할 수 있다.

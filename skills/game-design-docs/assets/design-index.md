@@ -12,7 +12,7 @@ Show the main actions, choices, and end states in a diagram or short sequence.
 
 Link each relevant subsystem to its owning design document. Include only the topics needed for this game. Link cross-cutting consequences from the owning rule.
 
-In an owning document, describe the trigger, state changes, ordering, exceptions, tunable values and units, and any unresolved decisions. Link back to the index and the feature spec.
+In an owning document, describe the trigger, state changes, ordering, exceptions, tunable values and units, and any unresolved decisions. For overlapping rules, show an input where order matters. Mark unresolved branches and the decision they need. Separate experimental values from defaults and enforced limits. Link back to the index and the feature spec.
 
 ## Delivery
 

@@ -14,6 +14,10 @@ Help the user make a playable idea concrete enough to design or test. Work in th
 3. When the user requests research, use available sources. For each relevant reference, record the observed mechanic or developer account, why it fits the question, and a testable hypothesis. Mark inferences. Avoid using references as specifications for copying a game.
 4. Describe the first 30 seconds, the repeated action, the key choice with consequences on both sides, and the session's goal and failure condition. Select the smallest experiment that can show whether the choice works. Name an observable behavior and a comparison when the comparison would distinguish two approaches.
 
+## Test the choice
+
+Try the simplest way to succeed while ignoring the intended tension. If one action always wins, explain why. Check what the player can tell before committing and how they learn the outcome. Keep new costs or rewards provisional. Name an observation that would weaken the hypothesis and a comparison that separates deliberate play from confusion. Avoid inferring intent from movement alone.
+
 ## Deliver the concept
 
 Use [the one-page template](assets/concept.md). A useful handoff explains what the player does, why the decision is hard, how the session ends, and what an experiment could teach. Record settled decisions, provisional assumptions, and open questions. If the critical choice remains vague, narrow that question and deliver a provisional concept if the user wants one.
