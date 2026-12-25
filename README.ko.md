@@ -24,6 +24,10 @@ flowchart LR
 
 ## 프로젝트에서 사용하기
 
+```sh
+npx skills add dogstar-skills/game-design-skills
+```
+
 1. GitHub에서 **Code → Download ZIP**을 선택하고 압축을 푼다.
 2. `skills/`에서 필요한 스킬 폴더를 통째로 복사한다. 게임 프로젝트의 Claude Code 폴더는 `.claude/skills/`, Codex 폴더는 `.agents/skills/`다. `SKILL.md`와 같은 폴더의 참고자료를 함께 둔다.
 3. 게임 프로젝트를 열고 스킬 이름을 선택하거나 요청에 넣는다. 자연어로 요청할 때는 에이전트가 스킬 설명을 보고 선택할 수도 있다. [Claude Code 안내](https://code.claude.com/docs/en/skills) · [Codex 안내](https://developers.openai.com/codex/skills)

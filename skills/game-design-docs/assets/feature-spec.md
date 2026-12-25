@@ -10,7 +10,7 @@ Say whether the behavior is planned, implemented in a prototype, or verified in 
 
 ## Rules and implementation
 
-Link to the owning design rule and the implementation PRD requirement by stable ID. Mention the player-visible edge cases that people need to understand.
+Link to the owning design rule and the implementation PRD requirement by stable ID. Describe cues before and after acting, including a blocked action when relevant. Separate the target behavior from any observed discrepancy.
 
 ## Example change request
 

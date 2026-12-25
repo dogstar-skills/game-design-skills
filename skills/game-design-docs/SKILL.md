@@ -1,11 +1,11 @@
 ---
 name: game-design-docs
-description: Use when writing a game design document from a concept, organizing linked game design docs, or changing documented gameplay, balance, UI, or feature specs and their implementation PRD.
+description: Use when assessing the impact of a proposed game rule change, writing a game design document from a concept, organizing linked game design docs, or changing documented gameplay, balance, UI, or feature specs and their implementation PRD.
 ---
 
 # Game Design Docs
 
-Produce linked design documents that people can navigate and that an implementer can use. Keep the user's language and the repository's established documentation format. If the request is an explanation or comparison, inspect the relevant materials and answer at that scope.
+Produce linked design documents that people can navigate and that an implementer can use. Keep the user's language and the repository's established documentation format. If the request is an explanation or comparison, inspect the relevant materials and explain the impact without editing files. Keep an experiment separate from a request to adopt a new default.
 
 ## Locate the owning rule
 
@@ -13,6 +13,12 @@ Produce linked design documents that people can navigate and that an implementer
 - For a new design, extract the loop, meaningful choices, session boundaries, and unresolved decisions from the concept. Create only the sections that support the requested scope. Prefer Markdown when the project lacks a convention.
 - For a revision, edit the owning detailed rule first. Follow only the affected links into features, PRD requirements, UI or other dependent rules. Keep requirements with unchanged meaning and existing IDs. Add an ID when a distinct behavior needs independent verification.
 - Keep one authoritative detailed rule and link to it from shorter views. If an existing generator owns a derived document, update the source and refresh the output through the project's workflow. The user should be able to request a gameplay outcome in plain language without choosing IDs or updating criteria themselves.
+
+## Resolve overlapping rules
+
+Trace one input through the affected rules in order. Look for explicit precedence. If two rules conflict and precedence is missing, show the competing outcomes and the smallest decision needed. Leave that branch open, continue unaffected work, and avoid encoding a guessed winner in a test. A new observation can motivate a revision without silently replacing an approved rule.
+
+For tuning, distinguish the trial range, the selected value and the enforced bound. Check the boundary and both sides. If a limit defeats the requested effect, explain why before changing it.
 
 ## Build the views
 
@@ -26,6 +32,6 @@ Use a diagram for state or player flow. For balance work, state units, the formu
 
 ## Finish the requested work
 
-Check links and IDs, consistency across views, and each affected criterion. A feature is ready for implementation when an implementer can tell what triggers it, what happens, which rule takes precedence, and how to check it. Record existing behavior separately when a prototype covers only part of the target.
+Check links and IDs, consistency across views, and each affected criterion. Try a plausible broken implementation that could still pass. Add an observation that exposes it, or flag a missing decision. A feature is ready for implementation when an implementer can tell what triggers it, what happens, which rule takes precedence, and how to check it. Record existing behavior separately when a prototype covers only part of the target.
 
 For a document-only request, deliver the affected specs. If the user also wants a playable change, establish the rule first and proceed to implementation and verification within their scope, using the feature workflow if available. For a playable-only request with established rules, route directly to the implementation task.

@@ -26,6 +26,10 @@ The user's requested outcome determines where work starts. “Document which dro
 
 ## Use in a project
 
+```sh
+npx skills add dogstar-skills/game-design-skills
+```
+
 1. On GitHub, open **Code → Download ZIP** and extract the archive.
 2. From `skills/`, copy the whole folder for each skill you want into the appropriate folder in the **game project**. Keep its supporting files beside `SKILL.md`.
 
