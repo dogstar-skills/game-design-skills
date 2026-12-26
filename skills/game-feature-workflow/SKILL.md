@@ -13,6 +13,8 @@ Take the requested gameplay behavior from repository requirements to the normal 
 2. Find the code, existing tests, and actual game or prototype entry point. Search by stable ID if present, then by input, state, or behavior. Check which build contains the feature and which behavior exists today.
 3. If documents are missing, follow [the repository entry guide](references/repository-entry.md). Reuse equivalent docs regardless of filename. Record the minimum missing requirement for an implementation request. For a verification-only request, inspect and test the existing behavior without editing the project or creating missing design documents.
 
+Before implementation, check which required assets and dependencies are available. Use a placeholder only if it preserves the behavior and cues under test. Report substitutions, checks that still need final assets and any blocked work.
+
 ## Apply the requested change
 
 For implementation requests, implement through the normal entry point. Respect settled decisions and explicit precedence. If a missing or conflicting decision materially affects gameplay, scope or saved progress, ask the user before implementing the affected behavior. Continue independent work. Resolve delegated choices with a brief rationale. Follow project conventions for minor, reversible details without asking. Preserve unrelated rules and relevant invariants. If the requested behavior changes a design decision, update the owning rule and affected feature spec and PRD before coding against it. For a prototype, limit the work to the controls and rules needed to test the named hypothesis, and label provisional defaults separately from approved rules. If the user asks only for design documentation, follow that document scope.
