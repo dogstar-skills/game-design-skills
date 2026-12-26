@@ -1,6 +1,6 @@
 ---
 name: game-design-docs
-description: Use when assessing the impact of a proposed game rule change, writing a game design document from a concept, organizing linked game design docs, or changing documented gameplay, balance, UI, or feature specs and their implementation PRD.
+description: Use when assessing the impact of a proposed game rule change, planning game asset production, writing a game design document from a concept, organizing linked game design docs, or changing documented gameplay, balance, UI, or feature specs and their implementation PRD.
 ---
 
 # Game Design Docs
@@ -31,6 +31,12 @@ For changes that affect pacing, trace one consequence across systems through the
 | [Implementation PRD](assets/prd.md) | Stable IDs, conditions, outcomes, exceptions and ordering, dependencies, and observable acceptance criteria |
 
 Use a diagram for state or player flow. For balance work, state units, the formula and its assumptions, and show the resulting curve when it answers a design question. For UI work, show the important states in a flow or a static mockup when helpful. Distinguish confirmed decisions, provisional numbers, and unresolved questions.
+
+## Plan asset work
+
+When planning assets, trace each feature and gameplay scene to independently producible and testable tasks. In the project's format, record where each asset is used, quantity and unit, production specs, dependencies and observable acceptance criteria. Flag unknowns. Order work by dependency and separate prototype needs from later work.
+
+Count shared originals once, link variants to their sources and distinguish reuse from new work. Cross-check the plan against feature specs for gaps, duplicates and inconsistent totals. For planning requests, leave asset creation out of scope.
 
 ## Finish the requested work
 
