@@ -1,18 +1,24 @@
 ---
 name: game-design-docs
-description: Use when assessing the impact of a proposed game rule change, planning game scenes, transitions or asset production, writing a game design document from a concept, organizing linked game design docs, or changing documented gameplay, balance, UI, or feature specs and their implementation PRD.
+description: Use when reviewing game design consistency, mapping system dependencies, assessing rule changes, planning game scenes, transitions or asset production, writing a game design document from a concept, organizing linked game design docs, or changing documented gameplay, balance, UI, or feature specs and their implementation PRD.
 ---
 
 # Game Design Docs
 
-Produce linked design documents that people can navigate and that an implementer can use. Keep the user's language and the repository's established documentation format. If the request is an explanation or comparison, inspect the relevant materials and explain the impact without editing files. Keep an experiment separate from a request to adopt a new default.
+Produce linked design documents that people can navigate and that an implementer can use. Keep the user's language and the repository's established documentation format. For review, explanation or comparison alone, report findings without editing files. Keep an experiment separate from a request to adopt a new default.
 
 ## Locate the owning rule
 
 - Read repository instructions and find the existing design index, feature specs, implementation PRD, and detailed rules. Preserve existing locations, IDs, and valid links. Use the desired player outcome to find the owning rule when a request names no file or ID.
 - For a new design, extract the loop, meaningful choices, session boundaries, and unresolved decisions from the concept. Create only the sections that support the requested scope. Prefer Markdown when the project lacks a convention.
-- For a revision, edit the owning detailed rule first. Follow only the affected links into features, PRD requirements, UI or other dependent rules. Keep requirements with unchanged meaning and existing IDs. Add an ID when a distinct behavior needs independent verification.
+- For a revision, edit the owning detailed rule first. Trace affected links and search for unlinked consumers of changed data, terms or events. Check downstream rules, UI, saves, technical decisions and tests where relevant. Keep requirements with unchanged meaning and existing IDs. Add an ID when a distinct behavior needs independent verification.
 - Keep one authoritative detailed rule and link to it from shorter views. If an existing generator owns a derived document, update the source and refresh the output through the project's workflow. The user should be able to request a gameplay outcome in plain language without choosing IDs or updating criteria themselves.
+
+## Check how systems fit together
+
+For a full design or review, follow the core loop to uncover implied systems. Identify who owns, updates and reads shared state. Flag missing prerequisites, circular dependencies and bottlenecks. Distinguish prototype essentials from optional candidates. Keep narrow changes scoped to affected paths.
+
+When systems interact, trace a plausible overlap in event order. Check data ranges and units at each handoff, duplicate effects, conflicting feedback and the resulting player choice. Look for competing demands on attention, dominant strategies, runaway rewards or stacked difficulty that undermine the intended experience. Frame uncertain effects on play as testable hypotheses.
 
 ## Resolve overlapping rules
 
@@ -46,6 +52,6 @@ Count shared originals once, link variants to their sources and distinguish reus
 
 ## Finish the requested work
 
-Check links and IDs, consistency across views, and each affected criterion. Try a plausible broken implementation that could still pass. Add an observation that exposes it, or flag a missing decision. A feature is ready for implementation when an implementer can tell what triggers it, what happens, which rule takes precedence, and how to check it. Record existing behavior separately when a prototype covers only part of the target.
+Check links and IDs. Compare affected values, formulas and acceptance criteria against their owning rules for the same build. Cite conflicting sources and distinguish intentional variants from unexplained differences. Try a plausible broken implementation that could still pass. When editing, add an observation that exposes it or flag the missing decision. In a review, report the gap and the check that would reveal it. A feature is ready for implementation when an implementer can tell what triggers it, what happens, which rule takes precedence, and how to check it. Record existing behavior separately when a prototype covers only part of the target.
 
 For a document-only request, deliver the affected specs. If the user also wants a playable change, establish the rule first and proceed to implementation and verification within their scope, using the feature workflow if available. For a playable-only request with established rules, route directly to the implementation task.

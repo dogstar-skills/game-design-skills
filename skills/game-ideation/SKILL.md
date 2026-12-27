@@ -16,6 +16,8 @@ Help the user make a playable idea concrete enough to design or test. Work in th
 
 ## Test the choice
 
+Separate the riskiest assumption about the player's decision from the biggest risk to building it. For each material risk, name the smallest test and a result that would change the plan. If feasibility is uncertain, propose measuring the effort to build one representative loop at the intended quality. When expanding scope, check that the original choice still matters.
+
 Try the simplest way to succeed while ignoring the intended tension. If one action always wins, explain why. Check what the player can tell before committing and how they learn the outcome. Keep new costs or rewards provisional. Name an observation that would weaken the hypothesis and a comparison that separates deliberate play from confusion. Avoid inferring intent from movement alone.
 
 For a full game, use the project's playtime target and define what counts toward it. Trace how the opening choice evolves through mastery, difficulty and the ending. What would prompt another attempt, and what behavior might signal repetition instead?
