@@ -52,12 +52,12 @@ For platform details, see the [Claude Code skill guide](https://code.claude.com/
 Add these rules to `AGENTS.md` for Codex or `CLAUDE.md` for Claude Code.
 
 ```md
-For game development requests, read the relevant skills and name them before starting.
+For game development requests, read the relevant skills and name them before starting. Read only the linked guides that apply.
 - Use game-ideation for concepts, core loops and playtest design.
 - Use game-design-docs for rules, balance, feature specs, asset scope and PRDs.
-- Use game-feature-workflow for focused prototypes, features, fixes and their tests.
+- Use game-feature-workflow for focused prototypes, feature work, debugging, profiling and regression tests.
 - Use game-production for architecture, integration, milestones, builds and patches.
-- Use game-asset-production to create, convert, import or audit assets.
+- Use game-asset-production for art direction, asset creation, conversion, import and audits.
 When design and implementation are both requested, apply game-design-docs first. Use the resulting spec for code and assets.
 If asked only to explain or verify, leave files unchanged.
 ```

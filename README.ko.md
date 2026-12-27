@@ -42,12 +42,12 @@ npx skills add dogstar-skills/game-design-skills
 Codex는 `AGENTS.md`에, Claude Code는 `CLAUDE.md`에 아래 규칙을 추가한다.
 
 ```md
-게임 개발 요청을 받으면 아래에서 해당하는 스킬을 읽고, 사용할 스킬 이름을 먼저 밝힌다.
+게임 개발 요청을 받으면 아래에서 해당하는 스킬을 읽고, 사용할 스킬 이름을 먼저 밝힌다. 연결된 참고 문서는 작업에 필요한 것만 읽는다.
 - 아이디어, 핵심 루프, 플레이 실험은 game-ideation을 따른다.
 - 규칙, 밸런스 설계, 기능 명세, 에셋 범위, PRD는 game-design-docs를 따른다.
-- 단일 기능과 실험용 프로토타입의 구현, 수정, 검증은 game-feature-workflow를 따른다.
+- 단일 기능 구현, 실험용 프로토타입, 디버깅, 성능 측정, 회귀 검사는 game-feature-workflow를 따른다.
 - 구조 설계, 통합, 마일스톤, 빌드, 패치는 game-production을 따른다.
-- 에셋 제작, 변환, 적용, 검수는 game-asset-production을 따른다.
+- 아트 디렉션과 에셋 제작, 변환, 적용, 검수는 game-asset-production을 따른다.
 기획과 구현을 함께 요청하면 game-design-docs를 먼저 적용하고 같은 명세로 코드와 에셋을 만든다.
 설명이나 검증만 요청하면 파일을 수정하지 않는다.
 ```
