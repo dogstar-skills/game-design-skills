@@ -2,13 +2,15 @@
 
 [한국어](README.ko.md)
 
-Three agent skills for exploring a game idea, writing linked design documents, and turning a feature spec into a playable change. Use one skill for a focused request or carry the same decision from concept to implementation.
+Five skills for taking a game from concept to a playable build. Start with the outcome you need.
 
 | If you want to… | Use | What you get |
 | --- | --- | --- |
 | Explore the tension of “leave now or stay for one more reward” | [Game Ideation](skills/game-ideation/SKILL.md) | A one-page concept and the smallest experiment worth playing |
 | Document a rule or revise an existing feature | [Game Design Docs](skills/game-design-docs/SKILL.md) | A linked design index, owning rules, player-facing specs, and implementation requirements |
 | Make the feature playable or check how it behaves | [Game Feature Workflow](skills/game-feature-workflow/SKILL.md) | A scoped implementation or verification result grounded in the repository's specs |
+| Integrate systems, build a vertical slice or verify a release | [Game Production](skills/game-production/SKILL.md) | A playable milestone, build evidence and remaining risks |
+| Create, import or audit game assets | [Game Asset Production](skills/game-asset-production/SKILL.md) | Editable sources, runtime files and checks in context |
 
 ## How the skills fit together
 
@@ -17,12 +19,15 @@ flowchart LR
     Idea["Feeling or game idea"] --> Concept["One-page concept"]
     Concept --> Docs["Design docs and PRD"]
     Change["Existing design change"] --> Docs
-    Docs --> Play["Implementation and verification"]
+    Docs --> Play["Feature implementation and checks"]
+    Docs --> Assets["Asset production"]
+    Play --> Build["Build integration and testing"]
+    Assets --> Build
     Concept -. "Small experiment" .-> Play
     Existing["Existing project and feature request"] --> Play
 ```
 
-The user's requested outcome determines where work starts. “Document which drone frames accept a turret module” starts in design. “Make those restrictions work in the hangar” starts in implementation. If the request asks for both, update the owning rule and its spec before implementing it. Feature requests can be phrased in player language. The agent follows the links to the matching requirement.
+Use the same feature IDs and acceptance criteria across code, assets and builds. A focused request can start at any step.
 
 ## Use in a project
 
@@ -49,14 +54,14 @@ Add these rules to `AGENTS.md` for Codex or `CLAUDE.md` for Claude Code.
 ```md
 For game development requests, read the relevant skills and name them before starting.
 - Use game-ideation for concepts, core loops and playtest design.
-- Use game-design-docs for rules, balance design, feature specs and PRDs.
-- Use game-feature-workflow for prototypes, implementation, bug fixes and verification.
-For combined design and implementation requests, apply game-design-docs before game-feature-workflow.
+- Use game-design-docs for rules, balance, feature specs, asset scope and PRDs.
+- Use game-feature-workflow for focused prototypes, features, fixes and their tests.
+- Use game-production for architecture, integration, milestones, builds and patches.
+- Use game-asset-production to create, convert, import or audit assets.
+When design and implementation are both requested, apply game-design-docs first. Use the resulting spec for code and assets.
 If asked only to explain or verify, leave files unchanged.
 ```
 
 ## Worked example
 
 [Residual Defense](examples/residual-defense.md) shows how one drone loadout rule moves from a player choice to a documented rule and a playable check.
-
-Each skill folder includes its own templates or references. A game project can use the skill alongside its existing document locations, rules, and test tools.
