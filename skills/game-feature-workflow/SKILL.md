@@ -11,7 +11,7 @@ Take the requested gameplay behavior from repository requirements to the normal 
 
 1. Locate and read the implementation PRD first when available. Find the requested behavior by outcome, then follow its requirement to the player-facing spec and owning design rule. Resolve conditions, numbers, priorities, and acceptance criteria there.
 2. Find the code, existing tests, and actual game or prototype entry point. Search by stable ID if present, then by input, state, or behavior. Check which build contains the feature and which behavior exists today.
-3. If documents are missing, follow [the repository entry guide](references/repository-entry.md). Reuse equivalent docs regardless of filename. Record the minimum missing requirement for an implementation request. For readiness or verification alone, leave files unchanged.
+3. A one-off prototype can use a brief with a hypothesis, inputs, rules and observable outcomes directly. Otherwise, if specs are missing, follow [the repository entry guide](references/repository-entry.md). For readiness or verification alone, leave files unchanged.
 
 Before coding, check prerequisites, assets, state ownership, unresolved decisions and observable success criteria against the target build. Distinguish ready work, conditional work with stated limits, concrete blockers and missing evidence. Use a placeholder only if it preserves the behavior and cues under test. Report substitutions and remaining checks.
 
@@ -23,7 +23,11 @@ For bugs, crashes, intermittent failures or profiling, start with [Debugging](re
 
 ## Apply the requested change
 
-For implementation requests, implement through the normal entry point. Respect settled decisions and explicit precedence. If a missing or conflicting decision materially affects gameplay, scope or saved progress, ask the user before implementing the affected behavior. Continue independent work. Resolve delegated choices with a brief rationale. Follow project conventions for minor, reversible details without asking. Preserve unrelated rules and relevant invariants. If the requested behavior changes a design decision, update the owning rule and affected feature spec and PRD before coding against it. For a prototype, limit the work to the controls and rules needed to test the named hypothesis, and label provisional defaults separately from approved rules. If the user asks only for design documentation, follow that document scope.
+For implementation requests, implement through the normal entry point. Respect settled decisions and explicit precedence. If a missing or conflicting decision materially affects gameplay, scope or saved progress, ask the user before implementing the affected behavior. Continue independent work. Resolve delegated choices with a brief rationale. Follow project conventions for minor, reversible details without asking. Preserve unrelated rules and relevant invariants.
+
+Reuse approved specs. If an approved change is still missing from the rules, apply game-design-docs once before coding. If unavailable, update the owning source and refresh affected specs and checks. For tuning, validate data and compare the loaded value to the rule. For documentation alone, stop at the requested specs.
+
+For prototypes, build only the controls and rules needed to test the hypothesis. Isolate trial values from defaults. Return observations and open questions for interpretation.
 
 ## Verify the outcome
 
@@ -37,4 +41,6 @@ Prefer existing validation and the same entry point the player uses. For a reque
 
 When a playtest misses its goal, rule out implementation errors first. Identify the smallest comparison that distinguishes tuning from changing a rule, cutting a feature or revisiting the core idea. Separate time spent retrying from progress. Leave unapproved cuts as recommendations.
 
-Report the resulting player-visible behavior, changed documents, and what was actually verified. Distinguish source inspection, logic tests, browser interaction, and performance measurements. Identify checks that could not run and why.
+For implementation work, update one existing verification record when in scope. Record the requirement or experiment, build and data revision, inputs, observations, pass/fail/untested status and next check. Preserve prior results and flag affected checks awaiting a rerun. Other views should link to it. If no record exists or the task is read-only, include this in the report.
+
+Report player-visible behavior and changed documents. Distinguish source inspection, logic tests, browser interaction, and performance measurements. Identify checks that could not run and why.
