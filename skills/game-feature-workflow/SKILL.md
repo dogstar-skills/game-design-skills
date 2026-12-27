@@ -1,6 +1,6 @@
 ---
 name: game-feature-workflow
-description: Use when implementing or changing playable game features or scene transitions, building or modifying an interactive prototype, checking implementation readiness, verifying existing game behavior, or measuring game performance in a repository.
+description: Use for implementing and verifying gameplay features, transitions and focused prototypes, checking implementation readiness, diagnosing and fixing bugs or crashes, or profiling gameplay performance.
 ---
 
 # Game Feature Workflow
@@ -18,6 +18,8 @@ Before coding, check prerequisites, assets, state ownership, unresolved decision
 For transitions, trace the actual entry and exit paths. Before coding, check which objects and systems must be ready, where their state lives and what resets or releases it.
 
 If asked only for readiness, report the evidence and the smallest step to clear each gap, then stop.
+
+For bugs, crashes, intermittent failures or profiling, start with [Debugging](references/debugging.md). For an investigation alone, report evidence and uncertainties without editing files.
 
 ## Apply the requested change
 
