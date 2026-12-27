@@ -1,6 +1,6 @@
 ---
 name: game-feature-workflow
-description: Use when implementing or changing playable game features or scene transitions, building or modifying an interactive prototype, verifying existing game behavior, or measuring game performance in a repository.
+description: Use when implementing or changing playable game features or scene transitions, building or modifying an interactive prototype, checking implementation readiness, verifying existing game behavior, or measuring game performance in a repository.
 ---
 
 # Game Feature Workflow
@@ -11,11 +11,13 @@ Take the requested gameplay behavior from repository requirements to the normal 
 
 1. Locate and read the implementation PRD first when available. Find the requested behavior by outcome, then follow its requirement to the player-facing spec and owning design rule. Resolve conditions, numbers, priorities, and acceptance criteria there.
 2. Find the code, existing tests, and actual game or prototype entry point. Search by stable ID if present, then by input, state, or behavior. Check which build contains the feature and which behavior exists today.
-3. If documents are missing, follow [the repository entry guide](references/repository-entry.md). Reuse equivalent docs regardless of filename. Record the minimum missing requirement for an implementation request. For a verification-only request, inspect and test the existing behavior without editing the project or creating missing design documents.
+3. If documents are missing, follow [the repository entry guide](references/repository-entry.md). Reuse equivalent docs regardless of filename. Record the minimum missing requirement for an implementation request. For readiness or verification alone, leave files unchanged.
 
-Before implementation, check which required assets and dependencies are available. Use a placeholder only if it preserves the behavior and cues under test. Report substitutions, checks that still need final assets and any blocked work.
+Before coding, check prerequisites, assets, state ownership, unresolved decisions and observable success criteria against the target build. Distinguish ready work, conditional work with stated limits, concrete blockers and missing evidence. Use a placeholder only if it preserves the behavior and cues under test. Report substitutions and remaining checks.
 
-For changes involving transitions, trace the actual entry and exit paths. Before coding, check which objects and systems must be ready, where their state lives and what resets or releases it.
+For transitions, trace the actual entry and exit paths. Before coding, check which objects and systems must be ready, where their state lives and what resets or releases it.
+
+If asked only for readiness, report the evidence and the smallest step to clear each gap, then stop.
 
 ## Apply the requested change
 
@@ -24,6 +26,8 @@ For implementation requests, implement through the normal entry point. Respect s
 ## Verify the outcome
 
 Use the feature's acceptance criteria to cover its ordinary path, relevant boundaries and rejected inputs, and important behavior the change must preserve. Challenge a weak check with a plausible fault (such as ignoring an action while still satisfying a limit). Observe both the required change and the constraint. Compare a positive and a blocked case from controlled starting states. In verification-only work, report gaps without editing the checks.
+
+When systems interact, exercise a shared event through the affected systems, including conflicting triggers where relevant. Check the final state and player feedback for missed, duplicated or out-of-order effects.
 
 Repeat affected transitions through the normal play path, including retries and returns where applicable. Check what persists, what resets, when input resumes and whether objects or handlers accumulate. For asynchronous transitions, test failure, cancellation and late completion. A superseded transition must not take control again.
 
