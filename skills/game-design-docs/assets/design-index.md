@@ -2,7 +2,7 @@
 
 ## Vision and current scope
 
-State the player experience, audience or platform if known, and the slice this design covers.
+State the player experience, known audience or platform and current slice. Keep agreed minimum and target release quantities, deferred work and exclusions distinct. Link existing scope decisions and reasons. Leave unknowns open.
 
 ## Player flow
 

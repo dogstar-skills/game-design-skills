@@ -4,7 +4,11 @@
 
 Identify the exact artifact, version, platform and configuration. Use the project's acceptance criteria. Test a clean install or equivalent, launch, first session, critical loop, exit and restart outside the development environment. Record pass, failure or untested with evidence per affected path. Missing launch evidence leaves runtime checks open.
 
-Compare the package and asset inventory both ways. Investigate missing references, unexpected files, temporary content, debug settings, credits and unresolved usage or disclosure terms. Check store claims against this build. Exercise supported languages, text scaling, focus and input methods. Test essential cues with sound muted or color distinctions removed where relevant. Report unmet commitments and release blockers separately from optional polish.
+Compare the exact package against the intended shipping set in both directions. Reuse an audit only if the artifact, shipping set and permissions still match. Flag missing, unexpected, temporary, superseded or uncleared files. Reconcile credits, provenance and disclosures with the applicable store requirements and claims. Check debug settings and language review for the shipped revisions. Exercise supported languages, text scaling, focus and input methods. Test essential cues with sound muted or color distinctions removed where relevant. Report unmet commitments and release blockers separately from optional polish.
+
+## Decide readiness
+
+Use project requirements. A known blocking failure means **not ready**. Otherwise missing, stale or untested required evidence means **undetermined**. Only verified required checks with no blockers support **ready**. Give the reasons and the next check. Keep the candidate fixed. For a replacement candidate, check the new package and rerun affected paths.
 
 ## Protect existing players
 
